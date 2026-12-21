@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "date": null,
+  "distribution": "dist/Phase-15-16",
+  "owner": "shariffakbar735-lab",
+  "repository": null,
+  "tag": null,
+  "platforms": [
+    {
+      "id": "windows",
+      "name": "Windows",
+      "status": "Available",
+      "architecture": "x64",
+      "requirements": "64-bit Windows 10 or 11 with Microsoft Edge WebView2 Runtime. Tested on Windows 11 x64. Git, language toolchains, model servers and Durable are separate, optional dependencies.",
+      "packages": [
+        {
+          "label": "Windows installer",
+          "file": "PASCAL-Setup-Windows-x64.exe",
+          "sha256": "5a26f1ff24d743fba4a303a31760c4f29f297d534e527a5242a1c622d4f3fc86"
+        },
+        {
+          "label": "Portable ZIP",
+          "file": "PASCAL-Windows-x64.zip",
+          "sha256": "222e1e1c6998a1bdcc9355390383299e04437c4bccee125d8ea10fa0cd47a752"
+        }
+      ],
+      "guide": "install"
+    },
+    {
+      "id": "mac",
+      "name": "macOS",
+      "status": "Not yet available",
+      "requirements": "There is no verified macOS desktop build. No architecture or minimum system version has been qualified.",
+      "packages": []
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "status": "Not yet available",
+      "requirements": "There is no verified Linux desktop build. The separate worker source package does not include the workstation interface.",
+      "packages": []
+    }
+  ],
+  "changes": [
+    "Operations now connects health checks, execution traces, incidents and recovery controls. Global profiles can create encrypted snapshots and preview restores.",
+    "Development Workbench adds saved-text References and Definitions, trace links and additional build recipes. AI Engineering adds versioned prompts, evaluation cases, retrieval pipelines and supervised agent starters.",
+    "Windows setup adds per-user installation, Windows app registration, shortcuts and in-place upgrades. The portable archive remains unchanged."
+  ],
+  "fixes": [
+    "The bundled Durable text workflow reads the preceding transform output before adding its suffix. Previously saved versions keep their original behavior."
+  ],
+  "limits": [
+    "No live model inference was qualified in the Phase 15-16 report. Test doubles exercised integration behavior.",
+    "Worker checks used loopback. Physical two-machine communication and the Linux runtime remain unqualified.",
+    "The installer has no publisher signature. Check your software policy and compare the SHA-256 values before running either download."
+  ],
+  "extras": [
+    {
+      "file": "PASCAL-Worker-Windows-x64.zip",
+      "sha256": "99c528aa21d71db53d675b84a5bf7915bd4e7bc133a6deac5355e49d175f60f1",
+      "label": "Standalone Windows worker"
+    }
+  ]
+}
